@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Good Fences Log-Post PBR (Bedrock)",
+    "description": "Subtle Log-Bark Posts & Sawn Plank Rails 3D Handheld Fences/Gates (13 Species incl. Pale Oak) + 128x PBR for Bedrock 26.0+",
+    "uuid": "642894f6-d50f-5179-98b3-8b9cbd3940a0",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "47869bb7-0c4d-534e-b084-cda76502914d",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

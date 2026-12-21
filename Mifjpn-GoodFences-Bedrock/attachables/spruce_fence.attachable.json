@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:spruce_fence",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_fences/fence3d_spruce_fence",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.good_fence"
+      },
+      "animations": {
+        "fp_hold": "animation.mifjpn.fence.first_person",
+        "tp_hold": "animation.mifjpn.fence.third_person"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "fp_hold": "c.is_first_person"
+          },
+          {
+            "tp_hold": "!c.is_first_person"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}
