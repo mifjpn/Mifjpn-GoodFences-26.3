@@ -8,8 +8,6 @@
 
 Procedural **Understated Log-Bark Post & Sawn Plank Rail 3D Handheld Fences / Gates & 128x Bamboo Culm PBR (`Mifjpn-GoodFences-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部アセットを使用せず、バニラの色味と寸法比率を忠実に保ちながら **「支柱は原木樹皮（天面は控えめな年輪木口）・横桟は挽き板・接合部に微細なほぞ段差」** を持たせた全13樹種（ペールオーク・サクラ・竹・ネザー系含む計25種）の 3D Attachable と、竹フェンス専用 128x128 立体法線 PBR を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
